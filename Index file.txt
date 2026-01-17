@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Wedding Celebration</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #fff5f7;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header {
+            background: #d6336c;
+            color: white;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 42px;
+        }
+
+        header p {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+        section {
+            margin: 40px 0;
+        }
+
+        h2 {
+            color: #d6336c;
+            margin-bottom: 15px;
+        }
+
+        .details p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .couple {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 250px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background: #f1f1f1;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Wedding Celebration</h1>
+    <p>We are getting married</p>
+</header>
+
+<div class="container">
+
+    <section class="couple">
+        <div class="card">
+            <h2>Groom</h2>
+            <p>Rahul Sharma</p>
+        </div>
+        <div class="card">
+            <h2>Bride</h2>
+            <p>Priya Verma</p>
+        </div>
+    </section>
+
+    <section class="details">
+        <h2>Wedding Details</h2>
+        <p>
+            <strong>Date:</strong> 15 March 2026 <br>
+            <strong>Time:</strong> 7:00 PM onwards <br>
+            <strong>Venue:</strong> Royal Garden Hall, Mumbai
+        </p>
+    </section>
+
+    <section>
+        <h2>Invitation Message</h2>
+        <p>
+            With the blessings of our families, we invite you to celebrate
+            our wedding and share the joy of this special day with us.
+        </p>
+    </section>
+
+</div>
+
+<footer>
+    © 2026 Wedding Celebration | All Rights Reserved
+</footer>
+
+</body>
+</html>
